@@ -34,7 +34,7 @@ opts.satellite_dir = []
 
 for i in opts.TEST_LIST:
     opts.drone_dir.append(os.path.join(opts.root_dir, f'{i:02}/{i:02}.csv'))
-    if 'UAV_visloc' in opts.root_dir:
+    if 'UAV_Visloc' in opts.root_dir:
         opts.satellite_dir.append(os.path.join(opts.root_dir, f'{i:02}/satellite_test'+ opts.test_mode + f'/{i:02}_coordinates.csv'))
     else:
         opts.satellite_dir.append(os.path.join(opts.root_dir, f'{i:02}/satellite_test'+ opts.test_mode + f'/{i:02}_coordinates.csv'))
@@ -44,7 +44,7 @@ configDict_satellite = {}
 for i in range(len(opts.TEST_LIST)):
     drone_coordinates_df = pd.read_csv(opts.drone_dir[i])
     drone_names = drone_coordinates_df.iloc[:, 1].values
-    if 'UAV_visloc' in opts.root_dir:
+    if 'UAV_Visloc' in opts.root_dir:
         drone_coordinates = drone_coordinates_df.iloc[:, [3, 4]].values
     else:
         drone_coordinates = drone_coordinates_df.iloc[:, [2, 3]].values
