@@ -33,7 +33,7 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
 
 1. Retrieval results
 
-   - Download the model weight files [[Google]](https://drive.google.com/file/d/1k7lfIZgvcdzAPPzFiS3kIVkFzHk7Mggv/view?usp=drive_link) and place them in the `checkpoints/` directory.
+   - Download the model weight files [[Google]](https://drive.google.com/drive/folders/17YwXwUW6lXT8f2AS80I75rzuRIqdrCgO?usp=drive_link) and place them in the `checkpoints/` directory.
      
    - Run the evaluation script: `python eval_real_world.py`, you will get:  
 
