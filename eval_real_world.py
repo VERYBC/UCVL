@@ -41,7 +41,7 @@ class Configuration:
 
     # Checkpoint to start from
     # "./checkpoints/Real_world_flight/BEMN-Tiny.pth"
-    # "./checkpointsReal_world_flight//BEMN-Base.pth"
+    # "./checkpoints/Real_world_flight//BEMN-Base.pth"
     checkpoint_start = "./checkpoints/Real_world_flight/BEMN-Tiny.pth"
 
     # Retrieval methods
