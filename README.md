@@ -7,12 +7,17 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
 
 1. Download [XIAN-Visloc](https://huggingface.co/datasets/VERYBC/XIAN_Visloc) and [UAV-Visloc](https://github.com/IntelliSensing/UAV-VisLoc?tab=readme-ov-file) .
    
-3. Build train and test sets using the .py files in `scripts` folder.
+2. Build train and test sets using the .py files in `scripts` folder.
    
 📌 Due to the large size of the constructed satellite image library, we recommend scaling the satellite image resolution to the required resolution in advance, that is, modifying the `target_size` in the file.
-  
-## 3. Real-world flight data test
-### 3.1. Data preprocess  
+
+## 3. Test in XIAN-Visloc and UAV-Visloc
+1. Download the weight files [[XIAN-Visloc]](https://drive.google.com/drive/folders/1n_a75Y_-ubsZv7bJLMtwpLsqcYlFJAFn?usp=drive_link) and [[UAV-Visloc]](https://drive.google.com/drive/folders/1pOfKKeHFmKnWkbF2pKvh9OawBiSj4tB5?usp=drive_link), and place them in the `checkpoints/` directory.
+
+2. Run  the evaluation script: `python eval_xian.py` or `python eval_uav.py`, and you will get the results of **Table 4**  in the paper.
+   
+## 4. Real-world flight data test
+### 4.1. Data preprocess  
 
 1. Download the [Real-world flight data](https://huggingface.co/datasets/VERYBC/XIAN_Visloc) and place it in the `data/` folder.
 
@@ -24,7 +29,7 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
      
 📌 If you do not adopt the UAV image resolution of (392, 392), you will need to modify the file path in the subsequent code.
    
-### 3.2. Coarse localization  
+### 4.2. Coarse localization  
 
 1. Retrieval results
 
@@ -49,7 +54,7 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
       | 2  | 66.75   | 42.78    | 17.71    | 8.98   |
       | 3  | 48.26   | 36.17    | 14.03    | 10.86  |
 
-### 3.3. Fine localization  
+### 4.3. Fine localization  
 
 1. Download the LoFTR model [weight files](https://drive.google.com/drive/folders/1DOcOPZb3-5cWxLqn256AhwUVjBPifhuf) and place them in the `feature_match/LoFTR/weights` directory.
  
@@ -71,10 +76,10 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
    📌 The results of RoMa and RoMav2 may exhibit slight variations.
 
 
-## 4. Acknowledgement
+## 5. Acknowledgement
 This repository is built using the [Sample4Geo](https://github.com/Skyy93/Sample4Geo).
 
-## 5. Citation
+## 6. Citation
 If you find this repository useful for your publications, please consider citing our paper.
 
 ```bibtex
