@@ -15,6 +15,8 @@ We collect a total of **21 flight trajectories** in Xi’an and Weinan, Shaanxi,
 1. Download the weight files [[XIAN-Visloc]](https://drive.google.com/drive/folders/1n_a75Y_-ubsZv7bJLMtwpLsqcYlFJAFn?usp=drive_link) and [[UAV-Visloc]](https://drive.google.com/drive/folders/1pOfKKeHFmKnWkbF2pKvh9OawBiSj4tB5?usp=drive_link), and place them in the `checkpoints/` directory.
 
 2. Run  the evaluation script: `python eval_xian.py` or `python eval_uav.py`, and you will get the results of **Table 4**  in the paper, but without the center-region matching method.
+
+📌 Due to incorrect settings during the previous sampling of satellite image libraries, the current correct result should be slightly higher than the report in the paper.
    
 ## 4. Real-world flight data test
 ### 4.1. Data preprocess  
