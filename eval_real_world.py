@@ -40,9 +40,9 @@ class Configuration:
     gallery_folder_test = []
 
     # Checkpoint to start from
-    # "./checkpoints/BEMN-Tiny.pth"
-    # "./checkpoints/BEMN-Base.pth"
-    checkpoint_start = "./checkpoints/BEMN-Tiny.pth"
+    # "./checkpoints/Real_world_flight/BEMN-Tiny.pth"
+    # "./checkpointsReal_world_flight//BEMN-Base.pth"
+    checkpoint_start = "./checkpoints/Real_world_flight/BEMN-Tiny.pth"
 
     # Retrieval methods
     if_SC_GA = True   # Semantic-space clustering and Geospatial aggregation
